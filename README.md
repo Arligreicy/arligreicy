@@ -1,26 +1,25 @@
 
-<!-- APRESENTAÇÃO -->
+<h2 align="center">👋 Olá, bem-vindo(a) ao meu GitHub!</h2>
 
-<h1 align="center">Olá sou Arligreicy (Arli)</h1>
+<h3 align="center">Sou Arligreicy, mas pode me chamar de Arli.</h3>
 
 <p align="center">
   <strong>Desenvolvedora Full-Stack</strong>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=18&pause=2500&color=5D91A8&center=true&vCenter=true&width=450&height=28&lines=Sistemas+%C2%B7+Integra%C3%A7%C3%B5es+%C2%B7+Tecnologia" alt="Sistemas, Integrações e Tecnologia" />
+  <i>Construindo, aprendendo e evoluindo através da tecnologia.</i>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=arligreicy&color=5D91A8&style=flat-square&label=Profile+views" alt="Visualizações do perfil" />
+  <a href="https://www.linkedin.com/in/arligreicy/"><img src="https://img.shields.io/badge/LinkedIn-21262D?style=flat-square&logo=linkedin&logoColor=58A6FF" alt="LinkedIn" /></a>&nbsp;<a href="mailto:arligreicy.dev@gmail.com"><img src="https://img.shields.io/badge/E--mail-21262D?style=flat-square&logo=gmail&logoColor=FFFFFF" alt="E-mail" /></a>
 </p>
-
 <!-- SOBRE MIM -->
 ---
 
 ## Sobre mim
 
-Tecnóloga em Sistemas para Internet pela **FATEC Jahu**.
+Sou a Arli, Tecnóloga em Sistemas para Internet pela **FATEC Jahu**.
 
 Atuo com desenvolvimento e manutenção de sistemas, utilizando PHP, CodeIgniter, JavaScript, MySQL e SQL Server.
 
