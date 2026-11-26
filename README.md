@@ -1,84 +1,126 @@
-<!-- BANNER -->
+
+<!-- ====================================================== -->
+<!--                        BANNER                          -->
+<!-- ====================================================== -->
+
 <div align="center">
-  
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=38&pause=900&color=FFFFFF&center=true&vCenter=true&width=800&height=70&lines=Olá,+eu+sou+a+Arligreicy!;Seja+muito+bem-vindo+ao+meu+GitHub!;Desenvolvedora+Web+💻" />
-  
+
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:161B22,100:5D91A8&height=220&section=header&text=Arligreicy&fontSize=48&fontColor=E6EDF3&fontAlignY=35&desc=Desenvolvedora%20Full-Stack&descSize=18&descAlignY=55" />
+
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=24&pause=2200&color=5D91A8&center=true&vCenter=true&width=650&height=50&lines=Desenvolvedora+Full-Stack;PHP+%C2%B7+CodeIgniter+%C2%B7+JavaScript;Sistemas+%C2%B7+Integra%C3%A7%C3%B5es+%C2%B7+Tecnologia" alt="Apresentação profissional" />
+
   <br>
 
-  <img src="https://komarev.com/ghpvc/?username=arligreicy&color=1E90FF" />
+  <img src="https://komarev.com/ghpvc/?username=arligreicy&color=5D91A8&style=flat-square&label=PROFILE+VIEWS" alt="Visualizações do perfil" />
 
 </div>
 
----
+<br>
 
-## ✨ Sobre mim
+<!-- ====================================================== -->
+<!--                       SOBRE MIM                        -->
+<!-- ====================================================== -->
 
-<div align="left">
+## Sobre mim
 
-🎓 **Tecnóloga em Sistemas para Internet**  
-🎓 **Pós-graduanda em Data Mining e Cibersegurança**  
-💡 Crio soluções eficientes, intuitivas e com foco na experiência do usuário  
-🚀 Apaixonada por desenvolvimento web  
-🔥 Sempre aprendendo, sempre evoluindo  
-👩‍💻 Foco atual: **PHP | Laravel | CodeIgniter | JavaScript**
+Tecnóloga em Sistemas para Internet pela **FATEC Jahu**.
 
-</div>
+Atuo com desenvolvimento e manutenção de sistemas, utilizando **PHP, CodeIgniter, JavaScript, MySQL e SQL Server**.
 
----
+Experiência com integrações e sistemas que utilizam **TOTVS RM**.
 
-## 🌟 Minhas Tecnologias Favoritas
+Pós-graduada em **Cibersegurança e Data Mining**. Certificada **Microsoft SC-900**.
 
-<div align="left">
+Sempre aprendendo e desenvolvendo novas soluções.
 
-<img height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" />  
-<img height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" />  
-<img height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/codeigniter/codeigniter-plain.svg" />  
-<img height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />  
-<img height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"/>  
-<img height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg"/>  
-<img height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"/>  
-<img height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original-wordmark.svg"/>  
-<img height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"/>  
-<img height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"/>  
-<img height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dot-net/dot-net-original.svg"/>  
+<br>
 
-</div>
+<!-- ====================================================== -->
+<!--                      TECNOLOGIAS                       -->
+<!-- ====================================================== -->
 
----
-
-## 📊 Estatísticas
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=arligreicy&show_icons=true&theme=tokyonight&count_private=true" alt="Estatísticas do GitHub" height="180">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arligreicy&layout=compact&theme=tokyonight" alt="Linguagens mais usadas" height="180">
-</p>
-
-## 📬 Entre em Contato
+## Tecnologias
 
 <div align="center">
 
-<a href="https://www.youtube.com/channel/UCECb6LNgChiKq5R9Z-od1Fg" target="_blank">
-  <img src="https://img.shields.io/badge/Youtube-1E90FF?style=for-the-badge&logo=youtube&logoColor=white">
-</a>
+  <h3>Utilizo no dia a dia</h3>
 
-<a href="https://www.instagram.com/arligreicy" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-00BFFF?style=for-the-badge&logo=instagram&logoColor=white">
-</a>
+  <br>
 
-<a href="https://www.linkedin.com/in/arligreicy-castro-543a411bb" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-1E90FF?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
+  <img src="https://skillicons.dev/icons?i=php,js,html,css,mysql&theme=dark" alt="PHP, JavaScript, HTML5, CSS3 e MySQL" />
 
-<a href="https://wa.me/5514998870808" target="_blank">
-  <img src="https://img.shields.io/badge/WhatsApp-00BFFF?style=for-the-badge&logo=whatsapp&logoColor=white">
-</a>
+  <br><br>
+
+  <img src="https://skillicons.dev/icons?i=bootstrap,git,github&theme=dark" alt="Bootstrap, Git e GitHub" />
+
+  <br><br>
+
+  <img src="https://img.shields.io/badge/CodeIgniter-161B22?style=for-the-badge&logo=codeigniter&logoColor=EF4223" alt="CodeIgniter" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/SQL%20Server-161B22?style=for-the-badge&logoColor=CC2927" alt="Microsoft SQL Server" />
+
+  <br><br>
+
+  <h3>Em aprendizado</h3>
+
+  <br>
+
+  <img src="https://skillicons.dev/icons?i=laravel,python,cs,docker,linux&theme=dark" alt="Laravel, Python, C#, Docker e Linux" />
 
 </div>
 
----
+<br>
+
+<!-- ====================================================== -->
+<!--                      ESTATÍSTICAS                      -->
+<!-- ====================================================== -->
+
+## Estatísticas
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=30&pause=2000&center=true&vCenter=true&width=500&height=60&lines=Viva+e+Prospere!;Crie+o+seu+próprio+destino!;Continue+Elevando+seu+Potencial!"/>
+
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=arligreicy&show_icons=true&include_all_commits=true&bg_color=161B22&title_color=8BB8CB&text_color=E6EDF3&icon_color=5D91A8&border_color=30363D&border_radius=12" alt="Estatísticas do GitHub" />
+
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arligreicy&layout=compact&bg_color=161B22&title_color=8BB8CB&text_color=E6EDF3&border_color=30363D&border_radius=12" alt="Linguagens mais utilizadas" />
+
 </div>
 
-<h2 align="center">💙 Obrigada por visitar meu perfil! 💙</h2>
+<br>
+
+<!-- ====================================================== -->
+<!--                        CONTATO                         -->
+<!-- ====================================================== -->
+
+## Contato
+
+<div align="center">
+
+  <br>
+
+  <a href="https://www.linkedin.com/in/arligreicy/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-5D91A8?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" />
+  </a>
+
+  &nbsp;
+
+  <a href="mailto:arligreicy.dev@gmail.com">
+    <img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=E6EDF3" alt="Email" />
+  </a>
+
+</div>
+
+<br>
+
+<!-- ====================================================== -->
+<!--                         RODAPÉ                         -->
+<!-- ====================================================== -->
+
+<div align="center">
+
+  <sub><i>Construindo, aprendendo e evoluindo através da tecnologia.</i></sub>
+
+  <br><br>
+
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:161B22,100:5D91A8&height=120&section=footer" />
+
+</div>
