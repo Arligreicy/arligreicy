@@ -54,6 +54,10 @@ Neste perfil, você encontrará projetos que desenvolvi, atividades acadêmicas,
   <img align="middle" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" title="Git" alt="Git" />&nbsp;
   <img align="middle" height="38" src="https://cdn.simpleicons.org/github/FFFFFF" title="GitHub" alt="GitHub" />
 </p>
+<p align="center">
+  <strong>Automação e integrações:</strong>&nbsp;
+  <img align="middle" height="38" src="https://cdn.simpleicons.org/n8n/EA4B71" title="n8n" alt="n8n" />
+</p>
 
 <!-- EM APRENDIZADO -->
 
